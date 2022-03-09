@@ -6,7 +6,7 @@
 | --- | --- |
 | Computing allows big data to be collected form users and provide customized ads that corresponds with the user's interest | Privacy concerns may rise as users are uncomfortable that their text messages are being reviewed and recorded |
 | Computing allows models to be easily built. This is beneficial since certain experiments will be hard / impossible to conduct in real-life. | The models built may have bias and assumptions that does not apply to the real world. Overly relying on the result of the simulation may result in wrong predictions, which may then cause the wrong actions to be taken. |
-| Computing allows complicated programs to be developed, creating games and other forms of entertainment. | Show file differences that haven't been staged |
+| Computing allows complicated programs to be developed, creating games and other forms of entertainment. | Games and other forms of entertainment using computers may be addicting, causing people to be unable to concentrate on their work. Furthermore, they are also harmful to human health (may result in issues in eyes etc.) |
 
 2. Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
 
