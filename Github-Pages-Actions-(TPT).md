@@ -6,6 +6,7 @@
 | --- | --- |
 | Computing allows big data to be collected form users and provide customized ads that corresponds with the user's interest | Privacy concerns may rise as users are uncomfortable that their text messages are being reviewed and recorded |
 | git diff | Show file differences that haven't been staged |
+| git diff | Show file differences that haven't been staged |
 
 2. Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
 
