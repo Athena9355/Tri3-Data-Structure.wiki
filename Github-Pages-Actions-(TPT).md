@@ -9,7 +9,7 @@
 | Computing allows complicated programs to be developed, creating games and other forms of entertainment. | Games and other forms of entertainment using computers may be addicting, causing people to be unable to concentrate on their work. Furthermore, they are also harmful to human health (may result in issues in eyes etc.) |
 
 2. Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
-I believe that the dopamine issue is real. I believe that video games are addictive and may especially affect a student's performance at school. For me, reasonable gaming and social media allows me to 
+I believe that the dopamine issue is real. I believe that video games are addictive and may especially affect a student's performance at school. For me, reasonable gaming and social media allows me to relax and take a break from school work. Thus, I think the dopamine issue is beneficial to me.
 
 
 ### TPT 0.2 related to Digital Divide Big Idea 5.2
