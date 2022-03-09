@@ -10,6 +10,8 @@
 
 2. Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
 
+
+
 ### TPT 0.2 related to Digital Divide Big Idea 5.2
 
 1. How does someone empower themself in a digital world?
