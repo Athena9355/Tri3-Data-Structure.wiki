@@ -5,7 +5,7 @@
 | Beneficial Effects | Harmful Effects |
 | --- | --- |
 | Computing allows big data to be collected form users and provide customized ads that corresponds with the user's interest | Privacy concerns may rise as users are uncomfortable that their text messages are being reviewed and recorded |
-| git diff | Show file differences that haven't been staged |
+| Computing allows models to be easily built. This is beneficial since certain experiments will be hard / impossible to conduct in real-life. | The models built may have bias and assumptions that does not apply to the real world. Overly relying on the result of the simulation may result in wrong predictions, which may then cause the wrong actions to be taken. |
 | git diff | Show file differences that haven't been staged |
 
 2. Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
