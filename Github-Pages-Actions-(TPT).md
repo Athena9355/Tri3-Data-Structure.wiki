@@ -19,6 +19,7 @@
 
 
 2. How does someone that is empowered help someone that is not empowered? Describe something you could do at Del Norte HS.
-
+> Someone that is empowered can help someone that is not empowered by 
 
 3. Is paper or red tape blocking digital empowerment? Are there such barriers at Del Norte? Elsewhere?
+> Red tape blocks digital empowerment, and there are such barriers at Del Norte. For example, the students are unable to have unlimited access to the school wifi. The school wifi does not allow students to enter certain websites. Another example is that, using a school chrome book, the student is unable to log in to other google accounts other than the school account. 
