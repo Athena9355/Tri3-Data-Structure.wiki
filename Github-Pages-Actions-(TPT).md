@@ -9,7 +9,7 @@
 | Computing allows complicated programs to be developed, creating games and other forms of entertainment. | Games and other forms of entertainment using computers may be addicting, causing people to be unable to concentrate on their work. Furthermore, they are also harmful to human health (may result in issues in eyes etc.) |
 
 2. Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
-
+I believe that the dopamine issue is real. 
 
 
 ### TPT 0.2 related to Digital Divide Big Idea 5.2
